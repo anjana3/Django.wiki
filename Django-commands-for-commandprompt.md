@@ -36,7 +36,7 @@
 
 **19. Press the (cntrl+c) to exit from server**
 
-**19. Create the first app **
+**20. Create the first app **
 
-**20. python manage.py startapp calc (calc is the example name of the app)**
+**21. python manage.py startapp calc (calc is the example name of the app)**
  
