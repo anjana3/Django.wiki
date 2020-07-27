@@ -22,5 +22,8 @@
 
 **12. django-admin --version ** (Check the version for installed django)
 
-13. 
+**13. Start a new project to this type a bleow command**
 
+**14. django-admin startproject First_prgm   (First_prgm is a example project folder name)**
+
+**15. Type the command (dir) to check the directories in the folder**
