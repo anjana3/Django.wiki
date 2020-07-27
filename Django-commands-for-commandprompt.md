@@ -22,7 +22,7 @@
 
 **12. django-admin --version ** (Check the version for installed Django)
 
-**13. Start a new project to this type a below command**
+**13. Start a new project to this type a below command** (Check the env is there or not to be activate the env file type command (workon (Env file name))
 
 **14. django-admin startproject First_prgm   (First_prgm is an example project folder name)**
 
