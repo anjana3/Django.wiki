@@ -15,3 +15,12 @@
 **8. make a virutal env type below command
 
 **9. mkvirtualenv test ** (test is the example env folder)
+
+**10. install the django in to this particular folder type the below command**
+
+**11. pip install django **
+
+**12. django-admin --version ** (Check the version for installed django)
+
+13. 
+
